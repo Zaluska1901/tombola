@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Tombola</title>
+  <link rel="stylesheet" href="grafica/style.css">
+  <script src="code/script.js"></script>
+</head>
+<body>
+
+  <h1>Tombola </h1>
+
+  <button onclick="nuovaSchedina()">Nuova schedina</button>
+  <button onclick="estraiNumero()">Estrai numero</button>
+  <button onclick="reset()">Reset</button>
+
+  <p>Ultimo estratto: <b id="ultimo">—</b></p>
+  <p>Numeri estratti: <b id="contatore">0</b>/90</p>
+
+  <div id="griglia" class="griglia"></div>
+
+  
+</body>
+</html>

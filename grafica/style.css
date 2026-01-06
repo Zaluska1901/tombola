@@ -1,0 +1,39 @@
+body{
+  padding: 20px;
+  background-color: red;
+}
+
+button{
+  padding: 8px 12px;
+  margin-right: 5px;
+}
+
+.griglia{
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(10, 55px);
+  gap: 6px;
+}
+
+.cella{
+  border: 1px solid black;
+  text-align: center;
+  padding: 12px 0;
+  font-weight: bold;
+  background-color: white;
+}
+
+
+.estratto{
+  background-color: lightgreen;
+}
+
+.cartella-destra{
+  border-right: 5px solid black;
+  margin-right: 6px;
+}
+
+.cartella-sotto{
+  border-bottom: 5px solid black;
+  margin-bottom: 6px;
+}
